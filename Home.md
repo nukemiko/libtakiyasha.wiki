@@ -1,1 +1,5 @@
-Welcome to the libtakiyasha wiki!
+欢迎使用 LibTakiyasha。以下是可能对你有用的内容：
+
+[如何使用（以及示例）](如何使用及示例.md)
+
+[LibTakiyasha 支持的格式以及所需的参数](支持的格式以及所需的参数.md)
